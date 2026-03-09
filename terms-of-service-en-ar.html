@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sa'raty Terms of Service | شروط وأحكام سعراتي</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #2c7be5;
+      --primary-dark: #1e60c0;
+      --text: #2d3748;
+      --light-text: #718096;
+      --bg: #ffffff;
+      --card: #f7fafc;
+      --border: #e2e8f0;
+      --shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+      --warning: #e53e3e;
+      --warning-bg: #fff5f5;
+      --warning-border: #fed7d7;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', 'Tajawal', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .date {
+      font-size: 1.1rem;
+      color: var(--light-text);
+      margin-bottom: 30px;
+    }
+
+    .lang-switch {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      padding: 12px 28px;
+      font-size: 1.05rem;
+      font-weight: 500;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      background: #edf2f7;
+      color: var(--text);
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: white;
+      box-shadow: 0 4px 15px rgba(44, 123, 229, 0.3);
+    }
+
+    .lang-btn:hover:not(.active) {
+      background: #e2e8f0;
+    }
+
+    .content {
+      background: var(--card);
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.9rem;
+      color: var(--primary);
+      margin: 2.2em 0 1em;
+      padding-bottom: 12px;
+      border-bottom: 3px solid var(--primary);
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    h3 {
+      font-size: 1.4rem;
+      margin: 1.8em 0 1em;
+      color: var(--text);
+    }
+
+    p, li {
+      font-size: 1.05rem;
+      margin: 1.1em 0;
+    }
+
+    ul, ol {
+      padding-left: 1.8em;
+      margin: 1.2em 0;
+    }
+
+    li {
+      margin-bottom: 0.8em;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .important-box {
+      margin: 1.5em 0;
+      padding: 20px 24px;
+      background: var(--warning-bg);
+      border-radius: 12px;
+      border: 1px solid var(--warning-border);
+      border-left: 4px solid var(--warning);
+    }
+
+    .important-box p {
+      margin: 0.5em 0;
+    }
+
+    .contact-info {
+      margin-top: 2em;
+      padding: 20px;
+      background: rgba(44, 123, 229, 0.05);
+      border-radius: 12px;
+      border: 1px solid rgba(44, 123, 229, 0.1);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding: 30px 0;
+      color: var(--light-text);
+      border-top: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    [dir="rtl"] h2 {
+      border-bottom: none;
+      border-right: 4px solid var(--primary);
+      padding-right: 12px;
+      padding-bottom: 0;
+    }
+
+    [dir="rtl"] .important-box {
+      border-left: 1px solid var(--warning-border);
+      border-right: 4px solid var(--warning);
+    }
+
+    [dir="rtl"] ul, [dir="rtl"] ol {
+      padding-left: 0;
+      padding-right: 1.8em;
+    }
+
+    @media (max-width: 768px) {
+      .container { padding: 30px 15px; }
+      h1 { font-size: 2.2rem; }
+      .content { padding: 30px; }
+      .lang-btn { padding: 10px 20px; font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>Sa'raty Terms of Service</h1>
+    <p class="date">Last updated March 9, 2026</p>
+  </header>
+
+  <div class="lang-switch">
+    <button class="lang-btn active" onclick="switchLanguage('en', event)">English</button>
+    <button class="lang-btn" onclick="switchLanguage('ar', event)">العربية</button>
+  </div>
+
+  <!-- ================= ENGLISH VERSION ================= -->
+  <div id="en-content" class="content" dir="ltr" lang="en">
+    <h2>TERMS OF SERVICE</h2>
+    <p>Last updated March 9, 2026</p>
+    <p>These Terms of Service ("Terms") govern your access to and use of the Saaraty mobile application ("App", "Service") operated by Hussam al Balushi ("we", "us", "our"). By creating an account or using the App, you agree to be bound by these Terms. If you do not agree, please do not use the App.</p>
+
+    <h2>TABLE OF CONTENTS</h2>
+    <ol>
+      <li>Acceptance of Terms</li>
+      <li>Use of the App</li>
+      <li>User Accounts</li>
+      <li>Intellectual Property</li>
+      <li>Fair Use Policy &amp; AI Usage Limits</li>
+      <li>Prohibited Activities</li>
+      <li>Monitoring &amp; Enforcement</li>
+      <li>Account Suspension &amp; Termination</li>
+      <li>Subscription &amp; Billing</li>
+      <li>Disclaimer &amp; Limitation of Liability</li>
+      <li>Changes to These Terms</li>
+      <li>Contact Us</li>
+    </ol>
+
+    <h2>1. ACCEPTANCE OF TERMS</h2>
+    <p>By using the fitness App ("Saaraty"), you agree to these Terms of Service. If you do not agree, please do not use the App. Your continued use of the App following any changes to these Terms constitutes acceptance of those changes.</p>
+
+    <h2>2. USE OF THE APP</h2>
+    <ul>
+      <li>The App is for <strong>personal, non-commercial use only</strong>.</li>
+      <li>You agree not to modify, distribute, or resell content from the App without permission.</li>
+      <li>You must be at least 13 years of age to use the App.</li>
+    </ul>
+
+    <h2>3. USER ACCOUNTS</h2>
+    <ul>
+      <li>Some features require creating an account.</li>
+      <li>You are responsible for maintaining the confidentiality of your account and password.</li>
+      <li>You must provide accurate and complete information when creating your account.</li>
+      <li>You are responsible for all activities that occur under your account.</li>
+      <li>You must notify us immediately of any unauthorized use of your account.</li>
+    </ul>
+
+    <h2>4. INTELLECTUAL PROPERTY</h2>
+    <ul>
+      <li>All content, design, software, AI models, and algorithms in the App are owned by Saaraty or its licensors.</li>
+      <li>Unauthorized copying, distribution, reverse engineering, or decompilation is strictly prohibited.</li>
+      <li>The Saaraty name, logo, and all related marks are trademarks of Hussam al Balushi.</li>
+    </ul>
+
+    <h2>5. FAIR USE POLICY &amp; AI USAGE LIMITS</h2>
+    <div class="important-box">
+      <p><strong>Important:</strong> Saaraty uses artificial intelligence (AI) to analyze food images and provide nutritional estimates. This AI service incurs real costs for every request processed. To ensure fair access for all users and to maintain the sustainability of the service, the following usage limits apply.</p>
+    </div>
+    <ul>
+      <li><strong>Free users</strong> are limited to <strong>15 AI food analyses per day</strong>.</li>
+      <li><strong>Premium subscribers</strong> are limited to <strong>50 AI food analyses per day</strong>.</li>
+      <li>These limits reset daily at midnight (UTC).</li>
+      <li>Saaraty reserves the right to adjust these limits at any time to ensure fair access for all users.</li>
+      <li>Exceeding these limits may result in temporary or permanent restriction of your access to AI features.</li>
+      <li>The AI service is provided on a best-effort basis and may be temporarily unavailable for maintenance or updates.</li>
+    </ul>
+
+    <h2>6. PROHIBITED ACTIVITIES</h2>
+    <p>You agree <strong>NOT</strong> to engage in any of the following activities:</p>
+    <ul>
+      <li><strong>Automated Access:</strong> Using bots, scripts, crawlers, emulators, or any automated tools to access, scrape, or interact with the App or its AI services.</li>
+      <li><strong>Reverse Engineering:</strong> Reverse-engineering, decompiling, or attempting to extract the source code, AI models, API keys, or backend logic of the App.</li>
+      <li><strong>Data Harvesting:</strong> Reselling, redistributing, or commercially exploiting data, nutritional analyses, or any output generated by the App's AI.</li>
+      <li><strong>Competitive Exploitation:</strong> Creating competing products or services using data or insights obtained from Saaraty.</li>
+      <li><strong>Account Abuse:</strong> Sharing your account credentials with others or operating multiple accounts to circumvent usage limits.</li>
+      <li><strong>AI Exploitation:</strong> Sending manipulated, synthetic, or bulk images designed to exploit or stress-test the AI system.</li>
+      <li><strong>Infrastructure Interference:</strong> Interfering with or disrupting the App's infrastructure, servers, or network connections.</li>
+      <li><strong>Security Circumvention:</strong> Circumventing any rate limits, security measures, or access controls implemented by the App.</li>
+      <li><strong>Fraudulent Activity:</strong> Using the App for any fraudulent, deceptive, or unlawful purpose.</li>
+    </ul>
+
+    <h2>7. MONITORING &amp; ENFORCEMENT</h2>
+    <p>Saaraty actively monitors usage patterns to detect abuse and protect the integrity of its services.</p>
+    <ul>
+      <li>We log AI usage data including request frequency, timestamps, and token consumption per user.</li>
+      <li>Abnormal usage patterns (e.g., unusually high request volumes, automated request signatures, or requests from emulators/bots) may trigger automatic throttling or account review.</li>
+      <li>Saaraty reserves the right to investigate any account suspected of violating these Terms.</li>
+      <li>We may use technical measures including device fingerprinting, request pattern analysis, and rate limiting to enforce these Terms.</li>
+    </ul>
+
+    <h2>8. ACCOUNT SUSPENSION &amp; TERMINATION</h2>
+    <div class="important-box">
+      <p><strong>Important:</strong> Saaraty reserves the right to suspend or permanently terminate any account that violates these Terms, at our sole discretion and without prior notice.</p>
+    </div>
+    <ul>
+      <li><strong>Grounds for termination</strong> include, but are not limited to: API abuse, bot activity, scraping, competitive data harvesting, or any prohibited activity listed above.</li>
+      <li>Upon termination, you will <strong>lose access to all App features</strong> and data associated with your account.</li>
+      <li>If your account is terminated for a Terms violation, you are <strong>NOT entitled to a refund</strong> of any subscription fees already paid. Subscription revenue is non-refundable in cases of policy violation.</li>
+      <li>Saaraty reserves the right to <strong>pursue legal remedies</strong> for damages caused by prohibited activities, including recovery of costs incurred from API abuse.</li>
+      <li>You may terminate your account at any time by contacting us at the email address listed below.</li>
+    </ul>
+
+    <h2>9. SUBSCRIPTION &amp; BILLING</h2>
+    <ul>
+      <li>Premium features require an active subscription managed through the <strong>Apple App Store</strong> or <strong>Google Play Store</strong>.</li>
+      <li>Subscriptions auto-renew unless cancelled at least 24 hours before the end of the current billing period.</li>
+      <li>Refunds are governed by the policies of Apple or Google, <strong>except where an account is terminated for Terms violations</strong>, in which case no refund will be issued.</li>
+      <li>Saaraty may modify subscription pricing with reasonable advance notice.</li>
+      <li>You can manage or cancel your subscription through your device's app store settings.</li>
+    </ul>
+
+    <h2>10. DISCLAIMER &amp; LIMITATION OF LIABILITY</h2>
+    <ul>
+      <li>AI-generated nutritional data is provided as an <strong>estimate only</strong> and should not be used as a substitute for professional dietary or medical advice.</li>
+      <li>Saaraty is provided <strong>"as is"</strong> without warranties of any kind, express or implied.</li>
+      <li>Saaraty shall not be liable for any indirect, incidental, or consequential damages arising from your use of the App.</li>
+      <li>Our total liability shall not exceed the amount you have paid for your subscription in the 12 months preceding the claim.</li>
+      <li>We do not guarantee the accuracy, completeness, or reliability of any AI-generated analysis.</li>
+    </ul>
+
+    <h2>11. CHANGES TO THESE TERMS</h2>
+    <p>Saaraty may update these Terms at any time. Continued use of the App after changes constitutes acceptance of the revised Terms. We will notify users of significant changes through the App or via email.</p>
+
+    <h2>12. CONTACT US</h2>
+    <p>If you have questions about these Terms or wish to report a violation, please contact us:</p>
+    <div class="contact-info">
+      <p><strong>Email:</strong> <a href="mailto:balush4ever@gmail.com">balush4ever@gmail.com</a></p>
+      <p><strong>App:</strong> Saaraty - Calorie Tracker</p>
+      <p><strong>Developer:</strong> Hussam al Balushi</p>
+    </div>
+  </div>
+
+  <!-- ================= ARABIC VERSION ================= -->
+  <div id="ar-content" class="content" dir="rtl" lang="ar" style="display:none;">
+    <h2>شروط الخدمة</h2>
+    <p>آخر تحديث: 9 مارس 2026</p>
+    <p>تحكم شروط الخدمة هذه ("الشروط") وصولك إلى تطبيق سعراتي للهاتف المحمول ("التطبيق"، "الخدمة") واستخدامك له، والذي يديره حسام البلوشي ("نحن"، "لنا"، "خاصتنا"). بإنشاء حساب أو استخدام التطبيق، فإنك توافق على الالتزام بهذه الشروط. إذا كنت لا توافق، يرجى عدم استخدام التطبيق.</p>
+
+    <h2>جدول المحتويات</h2>
+    <ol>
+      <li>قبول الشروط</li>
+      <li>استخدام التطبيق</li>
+      <li>حسابات المستخدمين</li>
+      <li>الملكية الفكرية</li>
+      <li>سياسة الاستخدام العادل وحدود استخدام الذكاء الاصطناعي</li>
+      <li>الأنشطة المحظورة</li>
+      <li>المراقبة والتنفيذ</li>
+      <li>تعليق الحساب وإنهاؤه</li>
+      <li>الاشتراك والفوترة</li>
+      <li>إخلاء المسؤولية وتحديد المسؤولية</li>
+      <li>التغييرات على هذه الشروط</li>
+      <li>اتصل بنا</li>
+    </ol>
+
+    <h2>1. قبول الشروط</h2>
+    <p>باستخدام تطبيق اللياقة البدنية ("سعراتي")، فإنك توافق على شروط الخدمة هذه. إذا كنت لا توافق، يرجى عدم استخدام التطبيق. يعد استمرارك في استخدام التطبيق بعد أي تغييرات على هذه الشروط بمثابة قبول لتلك التغييرات.</p>
+
+    <h2>2. استخدام التطبيق</h2>
+    <ul>
+      <li>التطبيق مخصص <strong>للاستخدام الشخصي غير التجاري فقط</strong>.</li>
+      <li>أنت توافق على عدم تعديل أو توزيع أو إعادة بيع أي محتوى من التطبيق دون إذن.</li>
+      <li>يجب أن يكون عمرك 13 عاماً على الأقل لاستخدام التطبيق.</li>
+    </ul>
+
+    <h2>3. حسابات المستخدمين</h2>
+    <ul>
+      <li>تتطلب بعض الميزات إنشاء حساب.</li>
+      <li>أنت مسؤول عن الحفاظ على سرية حسابك وكلمة مرورك.</li>
+      <li>يجب عليك تقديم معلومات دقيقة وكاملة عند إنشاء حسابك.</li>
+      <li>أنت مسؤول عن جميع الأنشطة التي تحدث تحت حسابك.</li>
+      <li>يجب عليك إخطارنا فوراً بأي استخدام غير مصرح به لحسابك.</li>
+    </ul>
+
+    <h2>4. الملكية الفكرية</h2>
+    <ul>
+      <li>جميع المحتويات والتصميمات والبرامج ونماذج الذكاء الاصطناعي والخوارزميات في التطبيق مملوكة لـ سعراتي أو الجهات المرخصة له.</li>
+      <li>يُحظر النسخ غير المصرح به أو التوزيع أو الهندسة العكسية أو فك التجميع بشكل صارم.</li>
+      <li>اسم سعراتي وشعاره وجميع العلامات ذات الصلة هي علامات تجارية لحسام البلوشي.</li>
+    </ul>
+
+    <h2>5. سياسة الاستخدام العادل وحدود استخدام الذكاء الاصطناعي</h2>
+    <div class="important-box">
+      <p><strong>مهم:</strong> يستخدم سعراتي الذكاء الاصطناعي لتحليل صور الطعام وتقديم تقديرات غذائية. تتكبد خدمة الذكاء الاصطناعي هذه تكاليف حقيقية لكل طلب يتم معالجته. لضمان الوصول العادل لجميع المستخدمين والحفاظ على استدامة الخدمة، تنطبق حدود الاستخدام التالية.</p>
+    </div>
+    <ul>
+      <li><strong>المستخدمون المجانيون</strong> يقتصرون على <strong>15 تحليل طعام بالذكاء الاصطناعي يومياً</strong>.</li>
+      <li><strong>المشتركون المميزون</strong> يقتصرون على <strong>50 تحليل طعام بالذكاء الاصطناعي يومياً</strong>.</li>
+      <li>تتم إعادة تعيين هذه الحدود يومياً عند منتصف الليل (بتوقيت UTC).</li>
+      <li>يحتفظ سعراتي بالحق في تعديل هذه الحدود في أي وقت لضمان الوصول العادل لجميع المستخدمين.</li>
+      <li>قد يؤدي تجاوز هذه الحدود إلى تقييد مؤقت أو دائم لوصولك إلى ميزات الذكاء الاصطناعي.</li>
+      <li>يتم تقديم خدمة الذكاء الاصطناعي على أساس أفضل جهد وقد تكون غير متاحة مؤقتاً للصيانة أو التحديثات.</li>
+    </ul>
+
+    <h2>6. الأنشطة المحظورة</h2>
+    <p>أنت توافق على <strong>عدم</strong> القيام بأي من الأنشطة التالية:</p>
+    <ul>
+      <li><strong>الوصول الآلي:</strong> استخدام الروبوتات أو البرامج النصية أو أدوات الزحف أو المحاكيات أو أي أدوات آلية للوصول إلى التطبيق أو خدمات الذكاء الاصطناعي الخاصة به أو استخراج البيانات منها.</li>
+      <li><strong>الهندسة العكسية:</strong> الهندسة العكسية أو فك التجميع أو محاولة استخراج الكود المصدري أو نماذج الذكاء الاصطناعي أو مفاتيح API أو منطق الخادم الخلفي.</li>
+      <li><strong>جمع البيانات:</strong> إعادة بيع أو إعادة توزيع أو استغلال تجاري للبيانات أو التحليلات الغذائية أو أي مخرجات يولدها ذكاء التطبيق الاصطناعي.</li>
+      <li><strong>الاستغلال التنافسي:</strong> إنشاء منتجات أو خدمات منافسة باستخدام البيانات أو الأفكار المستمدة من سعراتي.</li>
+      <li><strong>إساءة استخدام الحساب:</strong> مشاركة بيانات اعتماد حسابك مع الآخرين أو تشغيل حسابات متعددة للتحايل على حدود الاستخدام.</li>
+      <li><strong>استغلال الذكاء الاصطناعي:</strong> إرسال صور معدلة أو اصطناعية أو مجمعة مصممة لاستغلال أو اختبار نظام الذكاء الاصطناعي.</li>
+      <li><strong>التدخل في البنية التحتية:</strong> التدخل في البنية التحتية أو الخوادم أو اتصالات الشبكة الخاصة بالتطبيق أو تعطيلها.</li>
+      <li><strong>التحايل الأمني:</strong> التحايل على أي حدود للمعدل أو تدابير أمنية أو ضوابط وصول ينفذها التطبيق.</li>
+      <li><strong>النشاط الاحتيالي:</strong> استخدام التطبيق لأي غرض احتيالي أو خادع أو غير قانوني.</li>
+    </ul>
+
+    <h2>7. المراقبة والتنفيذ</h2>
+    <p>يراقب سعراتي أنماط الاستخدام بنشاط للكشف عن سوء الاستخدام وحماية سلامة خدماته.</p>
+    <ul>
+      <li>نقوم بتسجيل بيانات استخدام الذكاء الاصطناعي بما في ذلك تكرار الطلبات والطوابع الزمنية واستهلاك الرموز لكل مستخدم.</li>
+      <li>قد تؤدي أنماط الاستخدام غير الطبيعية (مثل أحجام الطلبات العالية بشكل غير عادي أو توقيعات الطلبات الآلية أو الطلبات من المحاكيات/الروبوتات) إلى تفعيل تقييد تلقائي أو مراجعة الحساب.</li>
+      <li>يحتفظ سعراتي بالحق في التحقيق في أي حساب يُشتبه في انتهاكه لهذه الشروط.</li>
+      <li>قد نستخدم تدابير تقنية بما في ذلك بصمة الجهاز وتحليل أنماط الطلبات وتحديد المعدل لتطبيق هذه الشروط.</li>
+    </ul>
+
+    <h2>8. تعليق الحساب وإنهاؤه</h2>
+    <div class="important-box">
+      <p><strong>مهم:</strong> يحتفظ سعراتي بالحق في تعليق أو إنهاء أي حساب ينتهك هذه الشروط بشكل دائم، وفقاً لتقديرنا الخاص ودون إشعار مسبق.</p>
+    </div>
+    <ul>
+      <li><strong>أسباب الإنهاء</strong> تشمل، على سبيل المثال لا الحصر: إساءة استخدام API، نشاط الروبوتات، استخراج البيانات، جمع البيانات التنافسية، أو أي نشاط محظور مذكور أعلاه.</li>
+      <li>عند الإنهاء، ستفقد <strong>الوصول إلى جميع ميزات التطبيق</strong> والبيانات المرتبطة بحسابك.</li>
+      <li>إذا تم إنهاء حسابك بسبب انتهاك الشروط، <strong>فلن يحق لك استرداد</strong> أي رسوم اشتراك مدفوعة بالفعل. إيرادات الاشتراك غير قابلة للاسترداد في حالات انتهاك السياسة.</li>
+      <li>يحتفظ سعراتي بالحق في <strong>متابعة سبل الانتصاف القانونية</strong> عن الأضرار الناجمة عن الأنشطة المحظورة، بما في ذلك استرداد التكاليف المتكبدة من إساءة استخدام API.</li>
+      <li>يمكنك إنهاء حسابك في أي وقت عن طريق الاتصال بنا على عنوان البريد الإلكتروني المدرج أدناه.</li>
+    </ul>
+
+    <h2>9. الاشتراك والفوترة</h2>
+    <ul>
+      <li>تتطلب الميزات المميزة اشتراكاً نشطاً يُدار من خلال <strong>متجر Apple App Store</strong> أو <strong>Google Play Store</strong>.</li>
+      <li>يتم تجديد الاشتراكات تلقائياً ما لم يتم إلغاؤها قبل 24 ساعة على الأقل من نهاية فترة الفوترة الحالية.</li>
+      <li>تخضع المبالغ المستردة لسياسات Apple أو Google، <strong>باستثناء الحالات التي يتم فيها إنهاء الحساب بسبب انتهاك الشروط</strong>، وفي هذه الحالة لن يتم إصدار أي استرداد.</li>
+      <li>قد يعدل سعراتي أسعار الاشتراك مع إشعار مسبق معقول.</li>
+      <li>يمكنك إدارة أو إلغاء اشتراكك من خلال إعدادات متجر التطبيقات على جهازك.</li>
+    </ul>
+
+    <h2>10. إخلاء المسؤولية وتحديد المسؤولية</h2>
+    <ul>
+      <li>يتم تقديم البيانات الغذائية المولدة بالذكاء الاصطناعي <strong>كتقدير فقط</strong> ولا ينبغي استخدامها كبديل عن المشورة الغذائية أو الطبية المهنية.</li>
+      <li>يتم تقديم سعراتي <strong>"كما هو"</strong> دون أي ضمانات من أي نوع، صريحة أو ضمنية.</li>
+      <li>لن يكون سعراتي مسؤولاً عن أي أضرار غير مباشرة أو عرضية أو تبعية ناشئة عن استخدامك للتطبيق.</li>
+      <li>لا تتجاوز مسؤوليتنا الإجمالية المبلغ الذي دفعته مقابل اشتراكك في الأشهر الـ 12 السابقة للمطالبة.</li>
+      <li>لا نضمن دقة أو اكتمال أو موثوقية أي تحليل يولده الذكاء الاصطناعي.</li>
+    </ul>
+
+    <h2>11. التغييرات على هذه الشروط</h2>
+    <p>قد يقوم سعراتي بتحديث هذه الشروط في أي وقت. يعد الاستمرار في استخدام التطبيق بعد التغييرات بمثابة قبول للشروط المعدلة. سنقوم بإخطار المستخدمين بالتغييرات الجوهرية من خلال التطبيق أو عبر البريد الإلكتروني.</p>
+
+    <h2>12. اتصل بنا</h2>
+    <p>إذا كانت لديك أسئلة حول هذه الشروط أو ترغب في الإبلاغ عن انتهاك، يرجى الاتصال بنا:</p>
+    <div class="contact-info">
+      <p><strong>البريد الإلكتروني:</strong> <a href="mailto:balush4ever@gmail.com">balush4ever@gmail.com</a></p>
+      <p><strong>التطبيق:</strong> سعراتي - متتبع السعرات الحرارية</p>
+      <p><strong>المطور:</strong> حسام البلوشي</p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 Sa'raty (سعراتي). All rights reserved.
+  </footer>
+</div>
+
+<script>
+  function switchLanguage(lang, event) {
+    document.getElementById('en-content').style.display = lang === 'en' ? 'block' : 'none';
+    document.getElementById('ar-content').style.display = lang === 'ar' ? 'block' : 'none';
+    document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+    if (event && event.target) event.target.classList.add('active');
+
+    if (lang === 'ar') {
+      document.documentElement.setAttribute('dir', 'rtl');
+      document.documentElement.setAttribute('lang', 'ar');
+      document.querySelector('h1').textContent = 'شروط وأحكام سعراتي';
+    } else {
+      document.documentElement.setAttribute('dir', 'ltr');
+      document.documentElement.setAttribute('lang', 'en');
+      document.querySelector('h1').textContent = "Sa'raty Terms of Service";
+    }
+  }
+</script>
+
+</body>
+</html>
